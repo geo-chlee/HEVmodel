@@ -1,0 +1,16 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+DEM/HoustonMetroplex_DEM_9m_NAD83.*
+DEM/HarrisCountyWatershed_DEM_9m_NAD83.*
+DEM/USGS_13_n31w095_20240229.*
+DEM/USGS_13_n30w096_20240229.*
+DEM/USGS_13_n31w096_20240229.*
+DEM/USGS_13_n30w095_20240229.*
+HarrisCounty_floodway.*
+HarrisCounty_floodway_union.*
+HarrisCounty_floodway_3types.*
+HarrisCounty_floodway_500yrs_disv.*
+HarrisCounty_floodway_100yrs_disv.*
+HarrisCounty_floodway_alltypes_disv.*
